@@ -2,7 +2,7 @@ Welcome to the AWayBack.Tools wiki!
 
 
 ## Create a new sprite atlas
-![](https://github.com/hazevich/AWayBack.Tools/blob/master/wiki/images/ClearSpriteAtlas.gif)
+![](https://github.com/hazevich/AWayBack.Tools/blob/master/wiki/images/CreateNewAtlas.gif)
 
 ## Open a sprite atlas
 ![](https://github.com/hazevich/AWayBack.Tools/blob/master/wiki/images/OpenSpriteAtlas.gif)
